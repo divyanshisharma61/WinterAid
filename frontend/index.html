@@ -1,0 +1,513 @@
+<!DOCTYPE html><html lang="en"><head>
+  <link rel="stylesheet" href="./style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WinterAid — Smart Winter Relief &amp; Donation Management</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d7e6932913fe7fc2===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#6E1534',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#8C2D4A',
+        'light-on-primary-container': '#FFABBD',
+        'light-secondary': '#346572',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B6E8F7',
+        'light-on-secondary-container': '#386977',
+        'light-tertiary': '#004315',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#005D21',
+        'light-on-tertiary-container': '#84D489',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F9',
+        'light-on-background': '#1B1B1C',
+        'light-surface': '#FCF9F9',
+        'light-surface-dim': '#DCD9DA',
+        'light-surface-bright': '#FCF9F9',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3F4',
+        'light-surface-container': '#F0EDEE',
+        'light-surface-container-high': '#EAE7E8',
+        'light-surface-container-highest': '#E4E2E3',
+        'light-on-surface': '#1B1B1C',
+        'light-surface-variant': '#F8DCE0',
+        'light-on-surface-variant': '#554245',
+        'light-outline': '#887275',
+        'light-outline-variant': '#DBC0C4',
+        'light-inverse-surface': '#303031',
+        'light-inverse-on-surface': '#F3F0F1',
+        'light-inverse-primary': '#FFB1C2',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB1C2',
+        'dark-on-primary': '#620A2B',
+        'dark-primary-container': '#8C2D4A',
+        'dark-on-primary-container': '#FFABBD',
+        'dark-secondary': '#9DCEDD',
+        'dark-on-secondary': '#003641',
+        'dark-secondary-container': '#184D5A',
+        'dark-on-secondary-container': '#8CBDCB',
+        'dark-tertiary': '#88D98D',
+        'dark-on-tertiary': '#003911',
+        'dark-tertiary-container': '#005D21',
+        'dark-on-tertiary-container': '#84D489',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131314',
+        'dark-on-background': '#E4E2E3',
+        'dark-surface': '#131314',
+        'dark-surface-dim': '#131314',
+        'dark-surface-bright': '#39393A',
+        'dark-surface-container-lowest': '#0E0E0F',
+        'dark-surface-container-low': '#1B1B1C',
+        'dark-surface-container': '#1F1F20',
+        'dark-surface-container-high': '#2A2A2B',
+        'dark-surface-container-highest': '#353536',
+        'dark-on-surface': '#E4E2E3',
+        'dark-surface-variant': '#554245',
+        'dark-on-surface-variant': '#DBC0C4',
+        'dark-outline': '#A38B8F',
+        'dark-outline-variant': '#554245',
+        'dark-inverse-surface': '#E4E2E3',
+        'dark-inverse-on-surface': '#303031',
+        'dark-inverse-primary': '#9F3C58',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'section-lg': '72px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Recursive"', 'sans-serif'],
+        'body': ['"Recursive"', 'sans-serif'],
+        'label': ['"Recursive"', 'sans-serif'],
+        'mono': ['"Azeret Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.02em', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.015em', fontWeight: '600' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.015em', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.01em', fontWeight: '600' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.01em', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.005em', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0em', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0em', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.01em', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.01em', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.02em', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.03em', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.02em', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Recursive:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Dark Hero Wrapper (matching reference screenshot's dark top band) -->
+    <div class="bg-dark-surface text-dark-on-surface">
+      <!-- Header -->
+      <header class="max-w-7xl mx-auto px-page-margin py-gutter-lg flex items-center justify-between gap-gutter-lg">
+        <a href="#home" class="inline-flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary rounded-md">
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">WinterAid ❄️</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#home" aria-current="page" class="font-label text-label-lg text-dark-primary">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="#about" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="#donate" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Donate</span>
+          </a>
+          <a href="#find-help" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Find Help</span>
+          </a>
+          <a href="#contact" class="font-label text-label-lg text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-tertiary -->
+          <button id="login-open-btn" type="button"
+            class="inline-flex items-center justify-center rounded-full bg-transparent text-dark-on-surface px-gutter-md py-gutter-sm font-label">
+              Login
+          </button>
+
+          <!-- COMPONENT: button-primary -->
+          <button id="signup-open-btn" type="button"
+            class="inline-flex items-center justify-center rounded-full bg-dark-primary text-dark-on-primary px-gutter-lg py-gutter-sm font-label">
+              Sign Up
+          </button>
+        </div>
+      </header>
+
+      <!-- Hero Section -->
+      <section id="home" class="max-w-7xl mx-auto px-page-margin pt-gutter-xl pb-section-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl">
+          <!-- Left Column -->
+          <div class="lg:col-span-6 flex flex-col items-start gap-gutter-lg">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-dark-primary">Give warmth this winter.</span>
+
+            <!-- COMPONENT: typography-display -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance">A Little Warmth Can Change a Life.</h1>
+
+            <!-- COMPONENT: typography-body -->
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">Alone we can do a little—together, we connect spare blankets, jackets, and sweaters with local volunteers and shelters to keep every neighbour warm.</p>
+
+            <!-- Dual CTAs -->
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <!-- COMPONENT: button-with-icon -->
+              <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-dark-primary text-dark-on-primary px-gutter-lg py-gutter-md font-label transition-colors duration-state-change ease-state-change hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">volunteer_activism</span>
+                <span data-design-text-token="label-lg" class="text-label-lg">Donate Warmth</span>
+              </button>
+
+              <!-- COMPONENT: button-secondary -->
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant px-gutter-lg py-gutter-md font-label transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-highest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-secondary">
+                <span data-design-text-token="label-lg" class="text-label-lg">Request Winter Help</span>
+              </button>
+            </div>
+
+            <!-- Upcoming Campaign Preview (matching bottom-left thumbnail + play button in reference) -->
+            <div class="pt-gutter-md flex items-center gap-gutter-md max-w-md">
+              <div class="relative w-24 h-24 rounded-lg overflow-hidden shrink-0 border border-dark-outline-variant">
+                <img src="video.png" alt="Neatly folded winter sweaters and scarves" class="w-full h-full object-cover" data-stitch-original-src="1882142cc6ac79f7===../../images/winter_sweater_thumb.jpg">
+                <span class="absolute inset-0 flex items-center justify-center bg-dark-scrim/30">
+                  <span class="w-9 h-9 rounded-full bg-dark-primary text-dark-on-primary inline-flex items-center justify-center">
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+                  </span>
+                </span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Join Our Upcoming Winter Drive</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">See how neighbourhood pickups reach 28 partner shelters each week.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Overlapping Circular Photos + Floating Volunteer Card -->
+          <div class="lg:col-span-6 relative flex items-center justify-center py-gutter-lg">
+            <div class="relative w-full max-w-lg pb-gutter-xl">
+              <!-- Primary Large Circle -->
+              <div class="w-72 h-72 sm:w-96 sm:h-96 rounded-full overflow-hidden border-4 border-dark-surface-container-high mx-auto lg:mx-0">
+                <img src="child.png"alt="Volunteers sorting folded wool blankets and winter coats" class="w-full h-full object-cover" data-stitch-original-src="85cb71660508d9b5===../../images/winter_charity_hero.jpg">
+              </div>
+
+              <!-- Secondary Overlapping Circle (Top Right) -->
+              <div class="hidden sm:block absolute -top-4 right-0 w-44 h-44 rounded-full overflow-hidden border-4 border-dark-surface bg-dark-surface-container">
+                <img src="womenspreading.png" alt="Volunteer handing a warm winter blanket to a community member" class="w-full h-full object-cover" data-stitch-original-src="02af91e132d0e95d===../../images/winter_coat_circle.jpg">
+              </div>
+
+              <!-- Floating White Metric Card (Bottom Center) -->
+              <div class="relative sm:absolute sm:bottom-0 sm:left-1/2 sm:-translate-x-1/2 -mt-8 sm:mt-0 w-64 rounded-lg bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant p-gutter-md flex flex-col items-center gap-gutter-sm">
+                <div class="flex items-center gap-gutter-md">
+                  <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-variant text-light-primary shrink-0">
+                    <span class="material-symbols-outlined text-title-lg" aria-hidden="true">diversity_1</span>
+                  </span>
+                  <div class="flex flex-col">
+                    <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface tabular-nums">140+</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Active Volunteers</span>
+                  </div>
+                </div>
+                <div class="flex items-center -space-x-2">
+                  <img src="women2.png" alt="Volunteer Maya" class="w-8 h-8 rounded-full object-cover border-2 border-light-surface-container-lowest" data-stitch-original-src="66526389b2d5e3d6===../../images/avatar_maya_lin.jpg">
+                  <img src="happychild.png" alt="Volunteer Sam" class="w-8 h-8 rounded-full object-cover border-2 border-light-surface-container-lowest" data-stitch-original-src="02af91e132d0e95d===../../images/winter_coat_circle.jpg">
+                  <img src="poor.png" alt="Volunteer Elena" class="w-8 h-8 rounded-full object-cover border-2 border-light-surface-container-lowest" data-stitch-original-src="85cb71660508d9b5===../../images/winter_charity_hero.jpg">
+                  <span class="w-8 h-8 rounded-full bg-light-secondary-container text-light-on-secondary-container border-2 border-light-surface-container-lowest inline-flex items-center justify-center font-mono text-label-sm tabular-nums">+137</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Light Below-the-Fold Mission Section (matching reference white section) -->
+    <main class="flex-1 bg-light-surface text-light-on-surface">
+      <section id="about" class="max-w-7xl mx-auto px-page-margin py-section-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 items-center gap-gutter-xl">
+          <!-- Left Photo -->
+          <div class="lg:col-span-5">
+            <div class="rounded-xl overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
+              <img src="happychild.png" alt="WinterAid volunteer delivering warm coats" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="02af91e132d0e95d===../../images/winter_coat_circle.jpg" style="background-color: burlywood;">
+            </div>
+          </div>
+
+          <!-- Right Mission Copy & Three Roles -->
+          <div class="lg:col-span-7 flex flex-col items-start gap-gutter-md">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">About Us</span>
+            <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance">Our Mission is to Bring Warmth to Those in Need</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">WinterAid bridges the gap between generous households, neighbourhood pickup volunteers, and local shelters—making sure clean blankets, jackets, and sweaters never sit idle.</p>
+
+            <div class="w-full grid grid-cols-1 sm:grid-cols-3 gap-gutter-md pt-gutter-sm">
+                <div class="role-card rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="title-md" class="role-title font-title text-title-md text-light-on-surface">Donors</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Add blankets & coats with pickup location and photo.</span>
+                </div>
+                <div class="role-card rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="title-md" class="role-title font-title text-title-md text-light-on-surface">Volunteers</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Claim nearby pickups and update delivery status.</span>
+                </div>
+                <div class="role-card rounded-lg bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="title-md" class="role-title font-title text-title-md text-light-on-surface">Organisations</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Track inventory and monitor citywide deliveries.</span>
+                </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Contact Information & Quick Pledge Form Section -->
+<section id="donate" class="bg-light-surface-container-low border-t border-light-outline-variant py-section-lg">
+  <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 items-start gap-gutter-xl">
+    <!-- Left: Contact Information & Hub Details -->
+    <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">Contact & Dispatch</span>
+        <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance">Reach Our Winter Relief Team</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">Coordinating a group coat drive, requesting urgent shelter blankets, or have a question before signing in? Reach our local dispatch desk directly.</p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md pt-gutter-xs">
+        <div class="flex items-start gap-gutter-md">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-primary shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+          </span>
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Central Dispatch Hub</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Kanker khera ,Meerut Cant </span>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-gutter-md">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-secondary shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+          </span>
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Winter Helpline</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">(+91) ****806497  · Daily 8:00 AM – 8:00 PM</span>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-gutter-md">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface shrink-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">mail</span>
+          </span>
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Direct Email</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">bhardwajdivyanshi772@gmail.com</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Quick Pledge & Inquiry Form -->
+    <div class="lg:col-span-7 rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg lg:p-gutter-xl">
+      <form id="landing-contact-form" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-md">
+          <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Quick Donation or Inquiry</h3>
+          <span id="form-success-pill" hidden class="inline-flex items-center gap-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs font-label text-label-sm">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+            <span>Received</span>
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="contact-name" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Your name</label>
+            <input id="contact-name" type="text" placeholder="Alex Rivera" class="rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md px-gutter-md py-gutter-sm focus:border-light-primary focus:ring-light-primary">
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="contact-email" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Email or phone</label>
+            <input id="contact-email" type="text" placeholder="alex@neighbourhood.org" class="rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md px-gutter-md py-gutter-sm focus:border-light-primary focus:ring-light-primary">
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="contact-topic" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">How can we help?</label>
+            <select id="contact-topic" class="rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md px-gutter-md py-gutter-sm focus:border-light-primary focus:ring-light-primary">
+              <option>Donate winter items</option>
+              <option>Volunteer for local pickups</option>
+              <option>Request winter supplies for a shelter</option>
+              <option>General question</option>
+            </select>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="contact-location" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Neighbourhood / pickup area</label>
+            <input id="contact-location" type="text" placeholder="Northside, Maple District" class="rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md px-gutter-md py-gutter-sm focus:border-light-primary focus:ring-light-primary">
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="contact-message" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Items, quantity, or message</label>
+          <textarea id="contact-message" rows="3" placeholder="e.g., 4 thermal blankets and 2 winter coats ready for weekend pickup." class="rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface font-body text-body-md px-gutter-md py-gutter-sm focus:border-light-primary focus:ring-light-primary"></textarea>
+        </div>
+
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md pt-gutter-xs">
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Our local coordinators reply within 2 hours during drive hours.</span>
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm font-label transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary shrink-0">
+            <span data-design-text-token="label-lg" class="text-label-lg">Send Message</span>
+          </button>
+        </div>
+      </form>
+      <p id="auth-switch-text">
+        Don't have an account?
+        <button type="button" id="auth-switch-btn">Sign Up</button>
+      </p>
+
+      <p id="auth-message"></p>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Footer -->
+<!-- Footer -->
+<footer id="contact" class="border-t border-light-outline-variant bg-light-surface-container-low">
+  <div class="max-w-7xl mx-auto px-page-margin py-section">
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+      <!-- Brand & About -->
+      <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-primary">WinterAid ❄️</span>
+        </div>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant max-w-sm text-pretty">
+          Smart Winter Relief & Donation Management — connecting generous donors, local volunteers, and community shelters to deliver warm blankets, coats, and essentials before the coldest nights hit.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Quick Links</span>
+        <nav class="flex flex-col gap-gutter-xs">
+          <a href="#home" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors">Home</a>
+          <a href="#about" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors">About Us</a>
+          <a href="#donate" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors">Donate Items</a>
+          <a href="#find-help" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors">Find Help</a>
+          <a href="#contact" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary transition-colors">Contact & Dispatch</a>
+        </nav>
+      </div>
+
+      <!-- Address & Contact Details -->
+      <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+        <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Contact & Hub Address</span>
+        <div class="flex flex-col gap-gutter-xs font-body text-body-sm text-light-on-surface-variant">
+          <p class="flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">location_on</span>
+            <span>Gali No. 7,New Sainik Colony,Divider Road, Meerut, UP 250001</span>
+          </p>
+          <p class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">mail</span>
+            <a href="mailto:hello@winteraid.org" class="hover:text-light-primary transition-colors">bhardwajdivyanshi772</a>
+          </p>
+          <p class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">call</span>
+            <span class="tabular-nums">(+91) ****806497 · Daily 8:00 AM – 8:00 PM</span>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Copyright Bar -->
+    <div class="mt-gutter-xl pt-gutter-md border-t border-light-outline-variant flex flex-col sm:flex-row items-center justify-between gap-gutter-sm font-body text-body-sm text-light-on-surface-variant">
+      <span>© 2026 WinterAid Relief Network. All rights reserved.</span>
+      <span>Built for community winter relief & transparent giving.</span>
+    </div>
+  </div>
+</footer>
+
+
+  </div>
+
+  <!-- Login / Sign Up Modal -->
+<div id="auth-modal" hidden class="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-gutter-md">
+  <div class="w-full max-w-md rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+    <div class="flex items-center justify-between">
+      <h3 id="auth-modal-title" class="font-headline text-headline-md text-light-on-surface">Login to WinterAid</h3>
+      <button id="auth-close-btn" type="button" class="text-light-on-surface-variant hover:text-light-on-surface text-title-lg">×</button>
+    </div>
+
+    <form id="auth-form" class="flex flex-col gap-gutter-sm">
+      <input id="auth-name" type="text" placeholder="Full name" hidden class="rounded-md border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-sm font-body text-body-md">
+      <input id="auth-email" type="email" placeholder="Email address" required class="rounded-md border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-sm font-body text-body-md">
+      <input id="auth-password" type="password" placeholder="Password" required class="rounded-md border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-sm font-body text-body-md">
+      <button id="auth-submit-btn" type="submit" class="mt-gutter-xs rounded-full bg-light-primary text-light-on-primary py-gutter-sm font-label text-label-lg hover:bg-light-primary-container transition-colors">
+        Login
+      </button>
+    </form>
+  </div>
+</div>
+
+<script src="./script.js"></script>
+</body></html>
