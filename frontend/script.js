@@ -1,7 +1,7 @@
 
 document.addEventListener('DOMContentLoaded', () => {
 
-    const API = 'http://localhost:4000/api';
+    const API = 'https://winteraid-backend.onrender.com/api';
 
     // =====================================
     // 1. CONTACT FORM - BACKEND CONNECTION
@@ -270,7 +270,7 @@ signupButtons.forEach(button => {
         try {
 
             const response = await fetch(
-                `http://localhost:4000/api/auth/${mode === 'signup' ? 'register' : 'login'}`,
+                `${API}/auth/${mode === 'signup' ? 'register' : 'login'}`,
                 {
                     method: 'POST',
                     headers: {
